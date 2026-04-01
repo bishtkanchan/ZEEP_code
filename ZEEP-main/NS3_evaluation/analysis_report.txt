@@ -1,0 +1,661 @@
+======================================================================
+SCENARIO 1: IMPACT OF VEHICLE DENSITY
+======================================================================
+
+======================================================================
+Analyzing: Vehicle Density - 200 vehicles
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           5.1066
+  Std Dev:        0.3838
+  Variance:       0.1473
+  95% CI:         [4.6301, 5.5831]
+  Margin Error:   ±0.4765
+
+Network Throughput:
+  Mean:           1.0179
+  Std Dev:        0.0315
+  Variance:       0.0010
+  95% CI:         [0.9788, 1.0569]
+  Margin Error:   ±0.0391
+
+Network PDR:
+  Mean:           0.6219
+  Std Dev:        0.0192
+  Variance:       0.0004
+  95% CI:         [0.5981, 0.6458]
+  Margin Error:   ±0.0239
+
+Control-to-CAM Ratio:
+  Mean:           0.0209
+  Std Dev:        0.0006
+  Variance:       0.0000
+  95% CI:         [0.0201, 0.0216]
+  Margin Error:   ±0.0007
+
+Average Join Delay:
+  Mean:           2778.7498
+  Std Dev:        31.6703
+  Variance:       1003.0059
+  95% CI:         [2739.4260, 2818.0737]
+  Margin Error:   ±39.3238
+
+Redundant Key Gen Ratio:
+  Mean:           0.0162
+  Std Dev:        0.0121
+  Variance:       0.0001
+  95% CI:         [0.0011, 0.0312]
+  Margin Error:   ±0.0150
+
+======================================================================
+Analyzing: Vehicle Density - 300 vehicles
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           5.6563
+  Std Dev:        0.2411
+  Variance:       0.0581
+  95% CI:         [5.3568, 5.9557]
+  Margin Error:   ±0.2994
+
+Network Throughput:
+  Mean:           1.5277
+  Std Dev:        0.0265
+  Variance:       0.0007
+  95% CI:         [1.4948, 1.5606]
+  Margin Error:   ±0.0329
+
+Network PDR:
+  Mean:           0.7138
+  Std Dev:        0.0147
+  Variance:       0.0002
+  95% CI:         [0.6956, 0.7321]
+  Margin Error:   ±0.0183
+
+Control-to-CAM Ratio:
+  Mean:           0.0216
+  Std Dev:        0.0003
+  Variance:       0.0000
+  95% CI:         [0.0213, 0.0219]
+  Margin Error:   ±0.0003
+
+Average Join Delay:
+  Mean:           2649.7309
+  Std Dev:        56.3412
+  Variance:       3174.3319
+  95% CI:         [2579.7741, 2719.6878]
+  Margin Error:   ±69.9569
+
+Redundant Key Gen Ratio:
+  Mean:           0.0213
+  Std Dev:        0.0102
+  Variance:       0.0001
+  95% CI:         [0.0086, 0.0340]
+  Margin Error:   ±0.0127
+
+======================================================================
+Analyzing: Vehicle Density - 500 vehicles
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           7.0861
+  Std Dev:        0.1042
+  Variance:       0.0108
+  95% CI:         [6.9568, 7.2154]
+  Margin Error:   ±0.1293
+
+Network Throughput:
+  Mean:           2.5989
+  Std Dev:        0.0126
+  Variance:       0.0002
+  95% CI:         [2.5833, 2.6145]
+  Margin Error:   ±0.0156
+
+Network PDR:
+  Mean:           0.8243
+  Std Dev:        0.0110
+  Variance:       0.0001
+  95% CI:         [0.8107, 0.8379]
+  Margin Error:   ±0.0136
+
+Control-to-CAM Ratio:
+  Mean:           0.0225
+  Std Dev:        0.0003
+  Variance:       0.0000
+  95% CI:         [0.0221, 0.0229]
+  Margin Error:   ±0.0004
+
+Average Join Delay:
+  Mean:           2434.4018
+  Std Dev:        34.1247
+  Variance:       1164.4940
+  95% CI:         [2392.0304, 2476.7732]
+  Margin Error:   ±42.3714
+
+Redundant Key Gen Ratio:
+  Mean:           0.0375
+  Std Dev:        0.0095
+  Variance:       0.0001
+  95% CI:         [0.0257, 0.0493]
+  Margin Error:   ±0.0118
+
+======================================================================
+Analyzing: Vehicle Density - 1000 vehicles
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           10.0266
+  Std Dev:        0.3007
+  Variance:       0.0904
+  95% CI:         [9.6532, 10.4000]
+  Margin Error:   ±0.3734
+
+Network Throughput:
+  Mean:           5.3431
+  Std Dev:        0.0557
+  Variance:       0.0031
+  95% CI:         [5.2740, 5.4122]
+  Margin Error:   ±0.0691
+
+Network PDR:
+  Mean:           0.9085
+  Std Dev:        0.0033
+  Variance:       0.0000
+  95% CI:         [0.9044, 0.9125]
+  Margin Error:   ±0.0041
+
+Control-to-CAM Ratio:
+  Mean:           0.0257
+  Std Dev:        0.0003
+  Variance:       0.0000
+  95% CI:         [0.0253, 0.0260]
+  Margin Error:   ±0.0003
+
+Average Join Delay:
+  Mean:           1983.5875
+  Std Dev:        49.8833
+  Variance:       2488.3442
+  95% CI:         [1921.6492, 2045.5258]
+  Margin Error:   ±61.9383
+
+Redundant Key Gen Ratio:
+  Mean:           0.0977
+  Std Dev:        0.0135
+  Variance:       0.0002
+  95% CI:         [0.0809, 0.1146]
+  Margin Error:   ±0.0168
+
+======================================================================
+Analyzing: Vehicle Density - 1500 vehicles
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           12.8826
+  Std Dev:        0.3813
+  Variance:       0.1454
+  95% CI:         [12.4091, 13.3560]
+  Margin Error:   ±0.4734
+
+Network Throughput:
+  Mean:           8.2150
+  Std Dev:        0.0690
+  Variance:       0.0048
+  95% CI:         [8.1294, 8.3007]
+  Margin Error:   ±0.0857
+
+Network PDR:
+  Mean:           0.9301
+  Std Dev:        0.0028
+  Variance:       0.0000
+  95% CI:         [0.9266, 0.9335]
+  Margin Error:   ±0.0034
+
+Control-to-CAM Ratio:
+  Mean:           0.0284
+  Std Dev:        0.0004
+  Variance:       0.0000
+  95% CI:         [0.0279, 0.0289]
+  Margin Error:   ±0.0005
+
+Average Join Delay:
+  Mean:           1690.6564
+  Std Dev:        34.1348
+  Variance:       1165.1832
+  95% CI:         [1648.2725, 1733.0403]
+  Margin Error:   ±42.3839
+
+Redundant Key Gen Ratio:
+  Mean:           0.1582
+  Std Dev:        0.0139
+  Variance:       0.0002
+  95% CI:         [0.1410, 0.1754]
+  Margin Error:   ±0.0172
+
+======================================================================
+SCENARIO 2: IMPACT OF ZONE SIZE
+======================================================================
+
+======================================================================
+Analyzing: Zone Size - 100m
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           7.0571
+  Std Dev:        0.1139
+  Variance:       0.0130
+  95% CI:         [6.9156, 7.1985]
+  Margin Error:   ±0.1414
+
+Network Throughput:
+  Mean:           2.5803
+  Std Dev:        0.0131
+  Variance:       0.0002
+  95% CI:         [2.5641, 2.5965]
+  Margin Error:   ±0.0162
+
+Network PDR:
+  Mean:           0.6950
+  Std Dev:        0.0085
+  Variance:       0.0001
+  95% CI:         [0.6844, 0.7056]
+  Margin Error:   ±0.0106
+
+Control-to-CAM Ratio:
+  Mean:           0.0239
+  Std Dev:        0.0003
+  Variance:       0.0000
+  95% CI:         [0.0235, 0.0242]
+  Margin Error:   ±0.0003
+
+Average Join Delay:
+  Mean:           2534.6569
+  Std Dev:        24.8866
+  Variance:       619.3430
+  95% CI:         [2503.7561, 2565.5577]
+  Margin Error:   ±30.9008
+
+Redundant Key Gen Ratio:
+  Mean:           0.0372
+  Std Dev:        0.0094
+  Variance:       0.0001
+  95% CI:         [0.0256, 0.0489]
+  Margin Error:   ±0.0116
+
+======================================================================
+Analyzing: Zone Size - 200m
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           7.0861
+  Std Dev:        0.1042
+  Variance:       0.0108
+  95% CI:         [6.9568, 7.2154]
+  Margin Error:   ±0.1293
+
+Network Throughput:
+  Mean:           2.5987
+  Std Dev:        0.0126
+  Variance:       0.0002
+  95% CI:         [2.5830, 2.6144]
+  Margin Error:   ±0.0157
+
+Network PDR:
+  Mean:           0.8243
+  Std Dev:        0.0110
+  Variance:       0.0001
+  95% CI:         [0.8107, 0.8379]
+  Margin Error:   ±0.0136
+
+Control-to-CAM Ratio:
+  Mean:           0.0225
+  Std Dev:        0.0003
+  Variance:       0.0000
+  95% CI:         [0.0221, 0.0229]
+  Margin Error:   ±0.0004
+
+Average Join Delay:
+  Mean:           2434.4018
+  Std Dev:        34.1247
+  Variance:       1164.4940
+  95% CI:         [2392.0304, 2476.7732]
+  Margin Error:   ±42.3714
+
+Redundant Key Gen Ratio:
+  Mean:           0.0375
+  Std Dev:        0.0095
+  Variance:       0.0001
+  95% CI:         [0.0257, 0.0493]
+  Margin Error:   ±0.0118
+
+======================================================================
+Analyzing: Zone Size - 400m
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           7.0576
+  Std Dev:        0.1138
+  Variance:       0.0130
+  95% CI:         [6.9163, 7.1990]
+  Margin Error:   ±0.1414
+
+Network Throughput:
+  Mean:           2.5807
+  Std Dev:        0.0131
+  Variance:       0.0002
+  95% CI:         [2.5644, 2.5970]
+  Margin Error:   ±0.0163
+
+Network PDR:
+  Mean:           0.8256
+  Std Dev:        0.0092
+  Variance:       0.0001
+  95% CI:         [0.8141, 0.8370]
+  Margin Error:   ±0.0115
+
+Control-to-CAM Ratio:
+  Mean:           0.0239
+  Std Dev:        0.0003
+  Variance:       0.0000
+  95% CI:         [0.0235, 0.0242]
+  Margin Error:   ±0.0003
+
+Average Join Delay:
+  Mean:           2535.7798
+  Std Dev:        26.3762
+  Variance:       695.7028
+  95% CI:         [2503.0295, 2568.5302]
+  Margin Error:   ±32.7504
+
+Redundant Key Gen Ratio:
+  Mean:           0.0372
+  Std Dev:        0.0094
+  Variance:       0.0001
+  95% CI:         [0.0256, 0.0489]
+  Margin Error:   ±0.0116
+
+======================================================================
+Analyzing: Zone Size - 600m
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           7.0576
+  Std Dev:        0.1138
+  Variance:       0.0130
+  95% CI:         [6.9163, 7.1990]
+  Margin Error:   ±0.1414
+
+Network Throughput:
+  Mean:           2.5805
+  Std Dev:        0.0131
+  Variance:       0.0002
+  95% CI:         [2.5642, 2.5968]
+  Margin Error:   ±0.0163
+
+Network PDR:
+  Mean:           0.8256
+  Std Dev:        0.0092
+  Variance:       0.0001
+  95% CI:         [0.8141, 0.8370]
+  Margin Error:   ±0.0115
+
+Control-to-CAM Ratio:
+  Mean:           0.0239
+  Std Dev:        0.0003
+  Variance:       0.0000
+  95% CI:         [0.0235, 0.0242]
+  Margin Error:   ±0.0003
+
+Average Join Delay:
+  Mean:           2535.7798
+  Std Dev:        26.3762
+  Variance:       695.7028
+  95% CI:         [2503.0295, 2568.5302]
+  Margin Error:   ±32.7504
+
+Redundant Key Gen Ratio:
+  Mean:           0.0372
+  Std Dev:        0.0094
+  Variance:       0.0001
+  95% CI:         [0.0256, 0.0489]
+  Margin Error:   ±0.0116
+
+======================================================================
+Analyzing: Zone Size - 800m
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           7.0576
+  Std Dev:        0.1138
+  Variance:       0.0130
+  95% CI:         [6.9163, 7.1990]
+  Margin Error:   ±0.1414
+
+Network Throughput:
+  Mean:           2.5806
+  Std Dev:        0.0131
+  Variance:       0.0002
+  95% CI:         [2.5643, 2.5969]
+  Margin Error:   ±0.0163
+
+Network PDR:
+  Mean:           0.8256
+  Std Dev:        0.0092
+  Variance:       0.0001
+  95% CI:         [0.8141, 0.8370]
+  Margin Error:   ±0.0115
+
+Control-to-CAM Ratio:
+  Mean:           0.0239
+  Std Dev:        0.0003
+  Variance:       0.0000
+  95% CI:         [0.0235, 0.0242]
+  Margin Error:   ±0.0003
+
+Average Join Delay:
+  Mean:           2535.7798
+  Std Dev:        26.3762
+  Variance:       695.7028
+  95% CI:         [2503.0295, 2568.5302]
+  Margin Error:   ±32.7504
+
+Redundant Key Gen Ratio:
+  Mean:           0.0372
+  Std Dev:        0.0094
+  Variance:       0.0001
+  95% CI:         [0.0256, 0.0489]
+  Margin Error:   ±0.0116
+
+======================================================================
+SCENARIO 3: IMPACT OF VEHICLE SPEED
+======================================================================
+
+======================================================================
+Analyzing: Vehicle Speed - Low (10-20 km/h)
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           8.4043
+  Std Dev:        0.1217
+  Variance:       0.0148
+  95% CI:         [8.2533, 8.5554]
+  Margin Error:   ±0.1511
+
+Network Throughput:
+  Mean:           3.1000
+  Std Dev:        0.0087
+  Variance:       0.0001
+  95% CI:         [3.0893, 3.1108]
+  Margin Error:   ±0.0108
+
+Network PDR:
+  Mean:           0.7921
+  Std Dev:        0.0086
+  Variance:       0.0001
+  95% CI:         [0.7813, 0.8028]
+  Margin Error:   ±0.0107
+
+Control-to-CAM Ratio:
+  Mean:           0.0213
+  Std Dev:        0.0003
+  Variance:       0.0000
+  95% CI:         [0.0208, 0.0217]
+  Margin Error:   ±0.0004
+
+Average Join Delay:
+  Mean:           2199.1621
+  Std Dev:        31.8551
+  Variance:       1014.7473
+  95% CI:         [2159.6088, 2238.7154]
+  Margin Error:   ±39.5533
+
+Redundant Key Gen Ratio:
+  Mean:           0.0375
+  Std Dev:        0.0066
+  Variance:       0.0000
+  95% CI:         [0.0292, 0.0457]
+  Margin Error:   ±0.0082
+
+======================================================================
+Analyzing: Vehicle Speed - Medium (30-50 km/h)
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           8.6085
+  Std Dev:        0.1159
+  Variance:       0.0134
+  95% CI:         [8.4646, 8.7524]
+  Margin Error:   ±0.1439
+
+Network Throughput:
+  Mean:           3.2648
+  Std Dev:        0.0077
+  Variance:       0.0001
+  95% CI:         [3.2552, 3.2744]
+  Margin Error:   ±0.0096
+
+Network PDR:
+  Mean:           0.7931
+  Std Dev:        0.0105
+  Variance:       0.0001
+  95% CI:         [0.7800, 0.8061]
+  Margin Error:   ±0.0130
+
+Control-to-CAM Ratio:
+  Mean:           0.0192
+  Std Dev:        0.0003
+  Variance:       0.0000
+  95% CI:         [0.0188, 0.0196]
+  Margin Error:   ±0.0004
+
+Average Join Delay:
+  Mean:           2367.5254
+  Std Dev:        34.6677
+  Variance:       1201.8498
+  95% CI:         [2324.4797, 2410.5710]
+  Margin Error:   ±43.0456
+
+Redundant Key Gen Ratio:
+  Mean:           0.0718
+  Std Dev:        0.0081
+  Variance:       0.0001
+  95% CI:         [0.0617, 0.0819]
+  Margin Error:   ±0.0101
+
+======================================================================
+Analyzing: Vehicle Speed - High (60-80 km/h)
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           5.6421
+  Std Dev:        0.1940
+  Variance:       0.0376
+  95% CI:         [5.4013, 5.8830]
+  Margin Error:   ±0.2409
+
+Network Throughput:
+  Mean:           1.8938
+  Std Dev:        0.0554
+  Variance:       0.0031
+  95% CI:         [1.8251, 1.9625]
+  Margin Error:   ±0.0687
+
+Network PDR:
+  Mean:           0.8435
+  Std Dev:        0.0144
+  Variance:       0.0002
+  95% CI:         [0.8256, 0.8613]
+  Margin Error:   ±0.0178
+
+Control-to-CAM Ratio:
+  Mean:           0.0290
+  Std Dev:        0.0008
+  Variance:       0.0000
+  95% CI:         [0.0280, 0.0300]
+  Margin Error:   ±0.0010
+
+Average Join Delay:
+  Mean:           2512.6007
+  Std Dev:        69.8936
+  Variance:       4885.1121
+  95% CI:         [2425.8163, 2599.3850]
+  Margin Error:   ±86.7843
+
+Redundant Key Gen Ratio:
+  Mean:           0.0317
+  Std Dev:        0.0059
+  Variance:       0.0000
+  95% CI:         [0.0244, 0.0390]
+  Margin Error:   ±0.0073
+
+======================================================================
+Analyzing: Vehicle Speed - VeryHigh (80-120 km/h)
+======================================================================
+
+Average End-to-End Latency:
+  Mean:           1.9202
+  Std Dev:        0.0975
+  Variance:       0.0095
+  95% CI:         [1.7992, 2.0412]
+  Margin Error:   ±0.1210
+
+Network Throughput:
+  Mean:           0.8542
+  Std Dev:        0.0082
+  Variance:       0.0001
+  95% CI:         [0.8440, 0.8644]
+  Margin Error:   ±0.0102
+
+Network PDR:
+  Mean:           0.8250
+  Std Dev:        0.0117
+  Variance:       0.0001
+  95% CI:         [0.8105, 0.8394]
+  Margin Error:   ±0.0145
+
+Control-to-CAM Ratio:
+  Mean:           0.0605
+  Std Dev:        0.0004
+  Variance:       0.0000
+  95% CI:         [0.0600, 0.0611]
+  Margin Error:   ±0.0006
+
+Average Join Delay:
+  Mean:           2459.4328
+  Std Dev:        63.2141
+  Variance:       3996.0210
+  95% CI:         [2380.9422, 2537.9235]
+  Margin Error:   ±78.4907
+
+Redundant Key Gen Ratio:
+  Mean:           0.0641
+  Std Dev:        0.0048
+  Variance:       0.0000
+  95% CI:         [0.0581, 0.0700]
+  Margin Error:   ±0.0060
+
+✓ Master report generated: simulation_results/ANALYSIS_REPORT.txt
+
+======================================================================
+✓ ANALYSIS COMPLETE
+======================================================================
